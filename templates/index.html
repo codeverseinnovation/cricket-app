@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Live Cricket Scores - Home{% endblock %}
+{% block content %}
+    <div id="controls">
+        <input type="text" id="search-box" placeholder="Search for a match...">
+        <select id="tournament-filter">
+            <option value="">All Tournaments</option>
+        </select>
+    </div>
+    <div id="scores-container"></div>
+{% endblock %}
